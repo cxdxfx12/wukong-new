@@ -1,0 +1,79 @@
+# Build directories
+build/*
+build_windows/*
+!build/WukongFreight.app
+!build/LicenseGenerator.app
+build_test/
+build-*/
+build_macos/
+cmake-build-*/
+QXlsx_build/
+
+# Package outputs
+dist/
+package/
+Package/
+release/
+*.zip
+*.dmg
+
+# Qt build files
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.qmlc
+*.jsc
+
+# Compiled Object files
+*.o
+*.obj
+*.a
+*.lib
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+# 例外：保留打包好的 .app
+!build/WukongFreight.app
+!build/LicenseGenerator.app
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data files
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+
+# Temp
+tmp/
+temp/
+C:\InnoSetup6/
+InnoSetup6/
+
+# Downloaded installers
+*.exe.download
